@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --msc-crimson: #C50337;
+    --msc-crimson-dark: #8B0226;
+    --msc-crimson-deep: #4A0315;
+    --msc-gold: #FEB42F;
+    --msc-cream: #FFFDCD;
+    --msc-noir: #060205;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #0F172A;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background-color: #C50337;
+    color: #FFFFFF;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #FECDD3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C50337;
+}
+
+/* FullCalendar v7 classic theme palette - MSC crimson on a light, standard calendar grid.
+   html:root outranks the :root block in palette.css, which loads after this file. */
+html:root {
+  --fc-classic-button: #FFFFFF;
+  --fc-classic-button-border: #CBD5E1;
+  --fc-classic-button-strong: #FFE4E6;
+  --fc-classic-button-strong-border: #C50337;
+  --fc-classic-button-outline: rgba(197, 3, 55, 0.35);
+  --fc-classic-button-foreground: #334155;
+
+  --fc-classic-primary: #C50337;
+  --fc-classic-primary-foreground: #FFFFFF;
+
+  --fc-classic-event: #C50337;
+  --fc-classic-event-contrast: #FFFFFF;
+  --fc-classic-highlight: rgba(197, 3, 55, 0.08);
+  --fc-classic-today: rgba(254, 180, 47, 0.14);
+  --fc-classic-now: #C50337;
+
+  --fc-classic-background: #FFFFFF;
+  --fc-classic-faint: #F8FAFC;
+  --fc-classic-muted: #F1F5F9;
+  --fc-classic-strong: #E2E8F0;
+
+  --fc-classic-foreground: #0F172A;
+  --fc-classic-faint-foreground: #94A3B8;
+  --fc-classic-muted-foreground: #64748B;
+
+  --fc-classic-border: #E2E8F0;
+  --fc-classic-strong-border: #CBD5E1;
+}
+
+/* Glass Panels with Crimson Noir & Gold Accents */
+.glass-panel {
+  background: #FFFFFF;
+  border: 1px solid rgba(197, 3, 55, 0.2);
+  box-shadow: 0 4px 16px 0 rgba(15, 23, 42, 0.06);
+}
+
+.glass-panel:hover {
+  border-color: rgba(197, 3, 55, 0.38);
+}
+
+.glass-panel-gold {
+  background: #FFFBEB;
+  border: 1px solid rgba(254, 180, 47, 0.45);
+}
+
+/* Badge & Glow Utility */
+.msc-glow-red {
+  box-shadow: 0 0 20px rgba(197, 3, 55, 0.2);
+}
+
+.msc-glow-gold {
+  box-shadow: 0 0 20px rgba(254, 180, 47, 0.25);
+}
